@@ -1,0 +1,73 @@
+# Parallel render of "Suara dari Sumur Tua" (repo 3 / B4, 1080x1920, 30fps, 1047 frames).
+# 20 matrix jobs, one frame-range chunk each. Each job renders MUTE video only;
+# the VM pulls all 20 artifacts and muxes the audio (VO + ambience + music + SFX).
+# No secrets, no paid APIs: every input (images, VO, ambience, music, SFX)
+# is already in this repo.
+name: render
+
+on:
+  workflow_dispatch:
+
+jobs:
+  chunk:
+    name: chunk-${{ matrix.chunk }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        chunk: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Ensure ffmpeg
+        run: |
+          if ! command -v ffmpeg >/dev/null 2>&1; then
+            sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          fi
+          ffmpeg -version | head -1
+
+      - name: Chunk name
+        id: names
+        run: |
+          NN=$(printf '%02d' ${{ matrix.chunk }})
+          echo "name=chunk-$NN" >> "$GITHUB_OUTPUT"
+          echo "file=chunk-$NN.mp4" >> "$GITHUB_OUTPUT"
+
+      - name: Install director deps
+        run: npm ci --no-audit --no-fund
+        working-directory: director
+
+      - name: Render chunk
+        run: node scripts/render-chunk.mjs project/project.json --chunk ${{ matrix.chunk }} --chunks 20 --out "${{ steps.names.outputs.file }}"
+
+      - name: Verify chunk
+        run: |
+          FILE="${{ steps.names.outputs.file }}"
+          # 1047 frames / 20 chunks: chunks 0-6 have 53 frames, chunks 7-19 have 52.
+          if [ "${{ matrix.chunk }}" -lt 7 ]; then EXP=53; else EXP=52; fi
+          INFO=$(ffprobe -v error -select_streams v:0 \
+            -show_entries stream=codec_name,width,height,r_frame_rate,nb_frames \
+            -of csv=p=0 "$FILE")
+          echo "chunk ${{ matrix.chunk }}: $INFO (expected ${EXP} frames)"
+          echo "$INFO" | grep -q '^h264,1080,1920,30/1,' || { echo "BAD CODEC/GEOMETRY: $INFO"; exit 1; }
+          FRAMES=$(echo "$INFO" | awk -F, '{print $NF}')
+          [ "$FRAMES" = "$EXP" ] || { echo "BAD FRAME COUNT: got $FRAMES, expected $EXP"; exit 1; }
+          test -s "$FILE.json" || { echo "Missing sidecar $FILE.json"; exit 1; }
+          echo "chunk ${{ matrix.chunk }} OK: $FRAMES frames"
+
+      - name: Upload chunk artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ steps.names.outputs.name }}
+          path: |
+            chunk-*.mp4
+            chunk-*.mp4.json
+          retention-days: 1
+          if-no-files-found: error

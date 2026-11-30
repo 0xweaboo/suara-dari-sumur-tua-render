@@ -1,0 +1,6 @@
+node_modules/
+work/
+output/
+chunk-*.mp4
+chunk-*.mp4.json
+.DS_Store

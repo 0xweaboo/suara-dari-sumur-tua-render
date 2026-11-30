@@ -1,0 +1,132 @@
+{
+  "opening": {
+    "version": 1,
+    "preset": "b4-portrait-poster-v1",
+    "shadow": "hook-shadow",
+    "setup": "hook-setup",
+    "payoff": "hook-payoff",
+    "underline": "hook-underline",
+    "picture": {
+      "before": "hook-before",
+      "after": "hook-after",
+      "meaning": "Lampu teras rumah tua menyala dan Raka pulang ke rumah itu — suara dari sumur sudah memanggil namanya.",
+      "region": {
+        "h": 500,
+        "w": 560,
+        "x": 280,
+        "y": 950
+      }
+    }
+  },
+  "shot": {
+    "start": 0,
+    "end": 3,
+    "layers": [
+      {
+        "id": "hook-before",
+        "type": "image",
+        "path": "assets/a1.png",
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 2275.5555555555557
+      },
+      {
+        "id": "hook-after",
+        "type": "image",
+        "path": "assets/a2.png",
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 2275.5555555555557,
+        "from": 1.05,
+        "keys": [
+          {
+            "t": 1.05,
+            "alpha": 0
+          },
+          {
+            "t": 1.35,
+            "alpha": 1
+          }
+        ]
+      },
+      {
+        "id": "hook-shadow",
+        "type": "shadow",
+        "direction": "down",
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 910.2222222222223
+      },
+      {
+        "id": "hook-setup",
+        "type": "text",
+        "b4Hook": "setup",
+        "text": "SUARA DARI",
+        "x": 96,
+        "y": 232.10666666666665,
+        "w": 1088,
+        "size": 74,
+        "bold": true,
+        "align": "center",
+        "color": "#f9edd3"
+      },
+      {
+        "id": "hook-payoff",
+        "type": "text",
+        "b4Hook": "payoff",
+        "text": "SUMUR TUA",
+        "lineSizes": [
+          242
+        ],
+        "lineColors": [
+          "#ea6f5b"
+        ],
+        "x": 128,
+        "y": 369.7777777777778,
+        "w": 1024,
+        "size": 242,
+        "bold": true,
+        "align": "center",
+        "color": "#ea6f5b",
+        "from": 0.4,
+        "pivotX": 512,
+        "pivotY": 121,
+        "keys": [
+          {
+            "t": 0.4,
+            "scaleX": 1.035,
+            "scaleY": 1.035
+          },
+          {
+            "t": 0.6000000000000001,
+            "scaleX": 1,
+            "scaleY": 1
+          }
+        ]
+      },
+      {
+        "id": "hook-underline",
+        "type": "underline",
+        "x": 498,
+        "y": 845.3688888888889,
+        "w": 284,
+        "lineWidth": 5,
+        "color": "#ea6f5b",
+        "from": 0.5,
+        "keys": [
+          {
+            "t": 0.5,
+            "progress": 0
+          },
+          {
+            "t": 0.78,
+            "progress": 1
+          }
+        ]
+      }
+    ]
+  }
+}

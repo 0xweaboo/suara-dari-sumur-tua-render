@@ -1,0 +1,945 @@
+{
+ "version": 1,
+ "style": "B4",
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "captionSize": 64,
+ "typography": {
+  "author_id": "beta"
+ },
+ "opening": {
+  "version": 1,
+  "preset": "b4-portrait-poster-v1",
+  "shadow": "hook-shadow",
+  "setup": "hook-setup",
+  "payoff": "hook-payoff",
+  "underline": "hook-underline",
+  "picture": {
+   "before": "hook-before",
+   "after": "hook-after",
+   "meaning": "Lampu teras rumah tua menyala dan Raka pulang ke rumah itu — suara dari sumur sudah memanggil namanya.",
+   "region": {
+    "h": 500,
+    "w": 560,
+    "x": 280,
+    "y": 950
+   }
+  }
+ },
+ "shots": [
+  {
+   "start": 0,
+   "end": 3,
+   "layers": [
+    {
+     "id": "hook-before",
+     "type": "image",
+     "path": "assets/a1.png",
+     "x": 0,
+     "y": 0,
+     "w": 1280,
+     "h": 2275.5555555555557
+    },
+    {
+     "id": "hook-after",
+     "type": "image",
+     "path": "assets/a2.png",
+     "x": 0,
+     "y": 0,
+     "w": 1280,
+     "h": 2275.5555555555557,
+     "from": 1.05,
+     "keys": [
+      {
+       "t": 1.05,
+       "alpha": 0
+      },
+      {
+       "t": 1.35,
+       "alpha": 1
+      }
+     ]
+    },
+    {
+     "id": "hook-shadow",
+     "type": "shadow",
+     "direction": "down",
+     "x": 0,
+     "y": 0,
+     "w": 1280,
+     "h": 910.2222222222223
+    },
+    {
+     "id": "hook-setup",
+     "type": "text",
+     "b4Hook": "setup",
+     "text": "SUARA DARI",
+     "x": 96,
+     "y": 232.10666666666665,
+     "w": 1088,
+     "size": 74,
+     "bold": true,
+     "align": "center",
+     "color": "#f9edd3"
+    },
+    {
+     "id": "hook-payoff",
+     "type": "text",
+     "b4Hook": "payoff",
+     "text": "SUMUR TUA",
+     "lineSizes": [
+      242
+     ],
+     "lineColors": [
+      "#ea6f5b"
+     ],
+     "x": 128,
+     "y": 369.7777777777778,
+     "w": 1024,
+     "size": 242,
+     "bold": true,
+     "align": "center",
+     "color": "#ea6f5b",
+     "from": 0.4,
+     "pivotX": 512,
+     "pivotY": 121,
+     "keys": [
+      {
+       "t": 0.4,
+       "scaleX": 1.035,
+       "scaleY": 1.035
+      },
+      {
+       "t": 0.6000000000000001,
+       "scaleX": 1,
+       "scaleY": 1
+      }
+     ]
+    },
+    {
+     "id": "hook-underline",
+     "type": "underline",
+     "x": 498,
+     "y": 845.3688888888889,
+     "w": 284,
+     "lineWidth": 5,
+     "color": "#ea6f5b",
+     "from": 0.5,
+     "keys": [
+      {
+       "t": 0.5,
+       "progress": 0
+      },
+      {
+       "t": 0.78,
+       "progress": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "end": 6.0,
+   "layers": [
+    {
+     "h": 2275.5555555555557,
+     "id": "s1-before",
+     "path": "assets/b1.png",
+     "type": "image",
+     "w": 1280,
+     "x": 0,
+     "y": 0
+    },
+    {
+     "h": 2275.5555555555557,
+     "id": "s1-after",
+     "path": "assets/b1b.png",
+     "type": "image",
+     "w": 1280,
+     "x": 0,
+     "y": 0,
+     "from": 1.2,
+     "keys": [
+      {
+       "alpha": 0,
+       "t": 1.2
+      },
+      {
+       "alpha": 1,
+       "t": 1.5
+      }
+     ]
+    }
+   ],
+   "start": 3.0
+  },
+  {
+   "end": 8.5,
+   "layers": [
+    {
+     "h": 2275.5555555555557,
+     "id": "s2-before",
+     "path": "assets/c1.png",
+     "type": "image",
+     "w": 1280,
+     "x": 0,
+     "y": 0
+    },
+    {
+     "h": 2275.5555555555557,
+     "id": "s2-after",
+     "path": "assets/c2.png",
+     "type": "image",
+     "w": 1280,
+     "x": 0,
+     "y": 0,
+     "from": 1.0,
+     "keys": [
+      {
+       "alpha": 0,
+       "t": 1.0
+      },
+      {
+       "alpha": 1,
+       "t": 1.3
+      }
+     ]
+    }
+   ],
+   "start": 6.0
+  },
+  {
+   "end": 11.0,
+   "layers": [
+    {
+     "h": 2275.5555555555557,
+     "id": "s3-before",
+     "path": "assets/d1.png",
+     "type": "image",
+     "w": 1280,
+     "x": 0,
+     "y": 0
+    },
+    {
+     "h": 2275.5555555555557,
+     "id": "s3-after",
+     "path": "assets/d1b.png",
+     "type": "image",
+     "w": 1280,
+     "x": 0,
+     "y": 0,
+     "from": 1.0,
+     "keys": [
+      {
+       "alpha": 0,
+       "t": 1.0
+      },
+      {
+       "alpha": 1,
+       "t": 1.3
+      }
+     ]
+    }
+   ],
+   "start": 8.5
+  },
+  {
+   "end": 13.75,
+   "layers": [
+    {
+     "h": 2275.5555555555557,
+     "id": "s4-before",
+     "path": "assets/d2a.png",
+     "type": "image",
+     "w": 1280,
+     "x": 0,
+     "y": 0
+    },
+    {
+     "h": 2275.5555555555557,
+     "id": "s4-after",
+     "path": "assets/d2b.png",
+     "type": "image",
+     "w": 1280,
+     "x": 0,
+     "y": 0,
+     "from": 1.0,
+     "keys": [
+      {
+       "alpha": 0,
+       "t": 1.0
+      },
+      {
+       "alpha": 1,
+       "t": 1.3
+      }
+     ]
+    }
+   ],
+   "start": 11.0
+  },
+  {
+   "end": 16.5,
+   "layers": [
+    {
+     "h": 2275.5555555555557,
+     "id": "s5-before",
+     "path": "assets/h1.png",
+     "type": "image",
+     "w": 1280,
+     "x": 0,
+     "y": 0
+    },
+    {
+     "h": 2275.5555555555557,
+     "id": "s5-after",
+     "path": "assets/h2.png",
+     "type": "image",
+     "w": 1280,
+     "x": 0,
+     "y": 0,
+     "from": 1.0,
+     "keys": [
+      {
+       "alpha": 0,
+       "t": 1.0
+      },
+      {
+       "alpha": 1,
+       "t": 1.3
+      }
+     ]
+    }
+   ],
+   "start": 13.75
+  },
+  {
+   "end": 19.5,
+   "layers": [
+    {
+     "h": 2275.5555555555557,
+     "id": "s6-before",
+     "path": "assets/e1.png",
+     "type": "image",
+     "w": 1280,
+     "x": 0,
+     "y": 0
+    },
+    {
+     "h": 2275.5555555555557,
+     "id": "s6-after",
+     "path": "assets/e2.png",
+     "type": "image",
+     "w": 1280,
+     "x": 0,
+     "y": 0,
+     "from": 1.0,
+     "keys": [
+      {
+       "alpha": 0,
+       "t": 1.0
+      },
+      {
+       "alpha": 1,
+       "t": 1.3
+      }
+     ]
+    }
+   ],
+   "start": 16.5
+  },
+  {
+   "end": 22.0,
+   "layers": [
+    {
+     "h": 2275.5555555555557,
+     "id": "s7-still",
+     "path": "assets/f1.png",
+     "type": "image",
+     "w": 1280,
+     "x": 0,
+     "y": 0
+    }
+   ],
+   "start": 19.5
+  },
+  {
+   "end": 24.5,
+   "layers": [
+    {
+     "h": 2275.5555555555557,
+     "id": "s8-before",
+     "path": "assets/f2a.png",
+     "type": "image",
+     "w": 1280,
+     "x": 0,
+     "y": 0
+    },
+    {
+     "h": 2275.5555555555557,
+     "id": "s8-after",
+     "path": "assets/f2b.png",
+     "type": "image",
+     "w": 1280,
+     "x": 0,
+     "y": 0,
+     "from": 1.0,
+     "keys": [
+      {
+       "alpha": 0,
+       "t": 1.0
+      },
+      {
+       "alpha": 1,
+       "t": 1.3
+      }
+     ]
+    }
+   ],
+   "start": 22.0
+  },
+  {
+   "end": 27.5,
+   "layers": [
+    {
+     "h": 2275.5555555555557,
+     "id": "s9-before",
+     "path": "assets/g1.png",
+     "type": "image",
+     "w": 1280,
+     "x": 0,
+     "y": 0
+    },
+    {
+     "h": 2275.5555555555557,
+     "id": "s9-after",
+     "path": "assets/g1b.png",
+     "type": "image",
+     "w": 1280,
+     "x": 0,
+     "y": 0,
+     "from": 1.0,
+     "keys": [
+      {
+       "alpha": 0,
+       "t": 1.0
+      },
+      {
+       "alpha": 1,
+       "t": 1.3
+      }
+     ]
+    }
+   ],
+   "start": 24.5
+  },
+  {
+   "end": 30.5,
+   "layers": [
+    {
+     "h": 2275.5555555555557,
+     "id": "s10-still",
+     "path": "assets/g2.png",
+     "type": "image",
+     "w": 1280,
+     "x": 0,
+     "y": 0
+    }
+   ],
+   "start": 27.5
+  },
+  {
+   "end": 32.5,
+   "layers": [
+    {
+     "h": 2275.5555555555557,
+     "id": "s11-before",
+     "path": "assets/n1.png",
+     "type": "image",
+     "w": 1280,
+     "x": 0,
+     "y": 0
+    },
+    {
+     "h": 2275.5555555555557,
+     "id": "s11-after",
+     "path": "assets/n2.png",
+     "type": "image",
+     "w": 1280,
+     "x": 0,
+     "y": 0,
+     "from": 1.0,
+     "keys": [
+      {
+       "alpha": 0,
+       "t": 1.0
+      },
+      {
+       "alpha": 1,
+       "t": 1.3
+      }
+     ]
+    }
+   ],
+   "start": 30.5
+  },
+  {
+   "end": 34.89,
+   "layers": [
+    {
+     "h": 2275.5555555555557,
+     "id": "s12-still",
+     "path": "assets/n2.png",
+     "type": "image",
+     "w": 1280,
+     "x": 0,
+     "y": 0
+    }
+   ],
+   "start": 32.5
+  }
+ ],
+ "captions": [
+  {
+   "start": 0.0,
+   "end": 1.8,
+   "text": "Raka pulang ke rumah tua itu"
+  },
+  {
+   "start": 1.8,
+   "end": 2.57,
+   "text": "karena satu suara."
+  },
+  {
+   "start": 3.64,
+   "end": 4.97,
+   "text": "Dari dalam sumur tua,"
+  },
+  {
+   "start": 6.14,
+   "end": 7.49,
+   "text": "ada yang memanggil namanya."
+  },
+  {
+   "start": 8.54,
+   "end": 8.84,
+   "text": "Pelan."
+  },
+  {
+   "start": 9.69,
+   "end": 10.44,
+   "text": "Setiap malam."
+  },
+  {
+   "start": 11.86,
+   "end": 12.6,
+   "text": "Dia menunduk."
+  },
+  {
+   "start": 13.66,
+   "end": 14.22,
+   "text": "Suara itu bukan gema,"
+  },
+  {
+   "start": 14.22,
+   "end": 14.93,
+   "text": "Suara itu mengenalnya."
+  },
+  {
+   "start": 15.98,
+   "end": 16.56,
+   "text": "Di pintu rumah,"
+  },
+  {
+   "start": 16.56,
+   "end": 17.41,
+   "text": "seseorang berdiri,"
+  },
+  {
+   "start": 19.04,
+   "end": 19.81,
+   "text": "Rambutnya panjang,"
+  },
+  {
+   "start": 19.81,
+   "end": 20.81,
+   "text": "Basah."
+  },
+  {
+   "start": 21.77,
+   "end": 22.87,
+   "text": "Besok pagi,"
+  },
+  {
+   "start": 23.62,
+   "end": 24.31,
+   "text": "sumur itu kering."
+  },
+  {
+   "start": 25.55,
+   "end": 26.34,
+   "text": "Tapi tiap malam,"
+  },
+  {
+   "start": 26.91,
+   "end": 27.69,
+   "text": "ada yang memanggil,"
+  },
+  {
+   "start": 28.85,
+   "end": 33.06,
+   "text": "dari dalam."
+  }
+ ],
+ "picture_motion": {
+  "author_id": "beta",
+  "shots": [
+   {
+    "after": "Lampu teras menyala hangat; cahaya jatuh ke teras dan punggung Raka",
+    "before": "Teras rumah gelap; Raka berjalan di jalan tanah menuju rumah",
+    "intent": "Opening: lampu teras menyala dan Raka pulang ke rumah tua itu",
+    "kind": "state_reveal",
+    "layer_ids": [
+     "hook-before",
+     "hook-after"
+    ],
+    "region": {
+     "h": 500,
+     "w": 560,
+     "x": 280,
+     "y": 950
+    },
+    "shot": 0,
+    "times": {
+     "after": 1.4,
+     "before": 0.5,
+     "hold": 2.0,
+     "mid": 1.2
+    }
+   },
+   {
+    "after": "Raka menoleh ke arah sumur, satu tangan terangkat",
+    "before": "Raka membelakangi sumur, kepala lurus menghadap rumah",
+    "intent": "Raka menyadari suara itu dan menoleh ke arah sumur",
+    "kind": "local_action",
+    "layer_ids": [
+     "s1-before",
+     "s1-after"
+    ],
+    "region": {
+     "h": 600,
+     "w": 500,
+     "x": 600,
+     "y": 1000
+    },
+    "shot": 1,
+    "times": {
+     "after": 4.6,
+     "before": 4.1,
+     "hold": 5.1,
+     "mid": 4.35
+    }
+   },
+   {
+    "after": "Tali dan ember bergoyang ke samping seperti ditarik tangan tak terlihat",
+    "before": "Tali menggantung lurus ke dalam lubang; ember diam di bibir sumur",
+    "intent": "Tali dan ember sumur bergoyang sendiri",
+    "kind": "local_action",
+    "layer_ids": [
+     "s2-before",
+     "s2-after"
+    ],
+    "region": {
+     "h": 650,
+     "w": 650,
+     "x": 550,
+     "y": 1050
+    },
+    "shot": 2,
+    "times": {
+     "after": 7.4,
+     "before": 6.9,
+     "hold": 7.9,
+     "mid": 7.15
+    }
+   },
+   {
+    "after": "Raka membungkuk lebih dalam, satu tangan meraih tali",
+    "before": "Raka bersandar di bibir sumur, kepala sedikit menunduk",
+    "intent": "Raka menunduk ke dalam sumur",
+    "kind": "local_action",
+    "layer_ids": [
+     "s3-before",
+     "s3-after"
+    ],
+    "region": {
+     "h": 1178,
+     "w": 806,
+     "x": 444,
+     "y": 1056
+    },
+    "shot": 3,
+    "times": {
+     "after": 9.9,
+     "before": 9.4,
+     "hold": 10.4,
+     "mid": 9.65
+    }
+   },
+   {
+    "after": "Kilau pucat samar muncul jauh di dasar kegelapan",
+    "before": "Lubang sumur gelap pekat tanpa apa pun di dasarnya",
+    "intent": "Kilau pucat muncul di dasar kegelapan sumur",
+    "kind": "state_reveal",
+    "layer_ids": [
+     "s4-before",
+     "s4-after"
+    ],
+    "region": {
+     "h": 600,
+     "w": 500,
+     "x": 450,
+     "y": 1000
+    },
+    "shot": 4,
+    "times": {
+     "after": 12.4,
+     "before": 11.9,
+     "hold": 12.9,
+     "mid": 12.15
+    }
+   },
+   {
+    "after": "Raka terkejut dan menoleh ke arah rumah, satu tangan terangkat ke dada",
+    "before": "Raka membungkuk di bibir sumur, kepala menunduk ke dalam lubang",
+    "intent": "Raka terkejut — suara itu mengenalnya — dan ia menoleh ke arah rumah",
+    "kind": "local_action",
+    "layer_ids": [
+     "s5-before",
+     "s5-after"
+    ],
+    "region": {
+     "h": 1000,
+     "w": 500,
+     "x": 600,
+     "y": 1200
+    },
+    "shot": 5,
+    "times": {
+     "after": 15.15,
+     "before": 14.65,
+     "hold": 15.65,
+     "mid": 14.9
+    }
+   },
+   {
+    "after": "Pintu terbuka; sosok perempuan berambut panjang berdiri membelakangi di ambang pintu",
+    "before": "Pintu kayu rumah tertutup; Raka menatapnya dari tepi kanan",
+    "intent": "Pintu rumah terbuka sendiri dan sosok perempuan berdiri di ambang",
+    "kind": "state_reveal",
+    "layer_ids": [
+     "s6-before",
+     "s6-after"
+    ],
+    "region": {
+     "h": 1055,
+     "w": 820,
+     "x": 310,
+     "y": 500
+    },
+    "shot": 6,
+    "times": {
+     "after": 17.9,
+     "before": 17.4,
+     "hold": 18.4,
+     "mid": 17.65
+    }
+   },
+   {
+    "after": "Sosok masih berdiri diam; tidak ada yang bergerak",
+    "before": "Sosok berdiri diam membelakangi, rambut menutupi punggung",
+    "intent": "Sosok berdiri diam di ambang pintu sebelum berbalik",
+    "kind": "motivated_hold",
+    "layer_ids": [
+     "s7-still"
+    ],
+    "region": {
+     "h": 1500,
+     "w": 650,
+     "x": 350,
+     "y": 650
+    },
+    "shot": 7,
+    "times": {
+     "after": 21.0,
+     "before": 19.8,
+     "hold": 21.4,
+     "mid": 20.5
+    },
+    "reason": "Sosok berdiri diam membelakangi Raka; keheningan ini yang membuat ia berbalik terasa mengancam.",
+    "supports_shot": 8
+   },
+   {
+    "after": "Wajahnya terungkap: wajah gelap kosong dengan dua mata pucat",
+    "before": "Sosok berbalik perlahan, wajah masih tertutup rambut",
+    "intent": "Sosok berbalik dan wajah gelapnya terungkap",
+    "kind": "local_action",
+    "layer_ids": [
+     "s8-before",
+     "s8-after"
+    ],
+    "region": {
+     "h": 800,
+     "w": 750,
+     "x": 350,
+     "y": 200
+    },
+    "shot": 8,
+    "times": {
+     "after": 23.4,
+     "before": 22.9,
+     "hold": 23.9,
+     "mid": 23.15
+    }
+   },
+   {
+    "after": "Tali menegang dan ember naik sendiri dari lubang, air menetes",
+    "before": "Ember tergantung di dalam lubang, tali kendur",
+    "intent": "Ember naik sendiri dari dalam sumur",
+    "kind": "local_action",
+    "layer_ids": [
+     "s9-before",
+     "s9-after"
+    ],
+    "region": {
+     "h": 800,
+     "w": 600,
+     "x": 400,
+     "y": 900
+    },
+    "shot": 9,
+    "times": {
+     "after": 25.9,
+     "before": 25.4,
+     "hold": 26.4,
+     "mid": 25.65
+    }
+   },
+   {
+    "after": "Sumur masih gelap; Raka mendengarkan suara dari dalam",
+    "before": "Sumur nyaris gelap seluruhnya; ember di atas bibir",
+    "intent": "Sumur gelap kembali sunyi setelah ember naik — Raka mendengarkan",
+    "kind": "motivated_hold",
+    "layer_ids": [
+     "s10-still"
+    ],
+    "region": {
+     "h": 1000,
+     "w": 650,
+     "x": 350,
+     "y": 800
+    },
+    "shot": 10,
+    "times": {
+     "after": 29.0,
+     "before": 27.8,
+     "hold": 29.4,
+     "mid": 28.5
+    },
+    "reason": "Setelah ember naik sendiri, keheningan sumur yang gelap membiarkan suara dari dalam kembali terdengar — ketegangan menggantung sebelum tetes terakhir jatuh.",
+    "supports_shot": 9,
+    "reuse_reason": "g2 dipakai ulang dari shot penutup rencana lama (23.5-25.13); framing sumur gelap yang sama menjaga kontinuitas akhir film."
+   },
+   {
+    "after": "Satu tetes air jatuh ke dalam kegelapan, riak samar dan kilau pucat",
+    "before": "Mulut sumur gelap pekat, tali menggantung diam",
+    "intent": "Satu tetes air jatuh ke dalam kegelapan sumur",
+    "kind": "local_action",
+    "layer_ids": [
+     "s11-before",
+     "s11-after"
+    ],
+    "region": {
+     "h": 1000,
+     "w": 650,
+     "x": 350,
+     "y": 800
+    },
+    "shot": 11,
+    "times": {
+     "after": 31.9,
+     "before": 31.4,
+     "hold": 32.2,
+     "mid": 31.65
+    },
+    "reuse_reason": "n2 dipakai juga di shot 12 sebagai hold penutup; satu gambar yang sama untuk beat tetes dan hold akhir."
+   },
+   {
+    "after": "Sumur tetap gelap; tidak ada yang bergerak",
+    "before": "Sumur masih gelap; satu tetes jatuh ke dalam lubang",
+    "intent": "Tetes terakhir jatuh; kegelapan sumur menahan ketegangan sampai film berakhir",
+    "kind": "motivated_hold",
+    "layer_ids": [
+     "s12-still"
+    ],
+    "region": {
+     "h": 1000,
+     "w": 650,
+     "x": 350,
+     "y": 800
+    },
+    "shot": 12,
+    "times": {
+     "after": 34.0,
+     "before": 32.8,
+     "hold": 34.4,
+     "mid": 33.5
+    },
+    "reason": "Setelah tetes terakhir jatuh, gambar sumur yang gelap dibiarkan diam sampai film berakhir — ketegangan menggantung.",
+    "supports_shot": 11,
+    "reuse_reason": "n2 dipakai ulang dari shot 11 sebagai hold penutup; gambar yang sama menjaga akhir film tetap tenang."
+   }
+  ]
+ },
+ "voice": {
+  "id": "gemini:gemini-3.8-flash-tts:fenrir",
+  "name": "Fenrir (Gemini gemini-3.8-flash-tts via Speko)",
+  "path": "audio/vo-sumur-tua-fenrir.mp3",
+  "lead": 0,
+  "tail": 1.5,
+  "trim_start": 0,
+  "user_override": "Pengguna menilai VO Leo 'jelek' (2026-11-30) dan memilih Fenrir setelah mendengar 5 contoh narasi horor. Fenrir: Gemini gemini-3.8-flash-tts via Speko, diolah seperti contoh yang disetujui user: EQ cut -2dB di 300Hz (resonansi dikurangi), rubberband pitch 0.96 (-4%), atempo 0.9. B4 default Brian/ElevenLabs tidak dipakai. VO Bahasa Indonesia. Script ditambah koma untuk jeda di beat twist/reveal (bukan gema, / seseorang berdiri, / ada yang memanggil, dari dalam)."
+ },
+ "ambience": [
+  {
+   "end": 34.888,
+   "fadeIn": 1.5,
+   "fadeOut": 1.5,
+   "gain": 0.15,
+   "loop": true,
+   "path": "audio/room-tone.wav",
+   "start": 0
+  }
+ ],
+ "music": {
+  "gain": 0.12,
+  "path": "audio/music-bed-ejah.wav"
+ },
+ "sfx": [
+  {
+   "gain": 0.8,
+   "kind": "file",
+   "path": "audio/creak-door.wav",
+   "time": 17.5
+  },
+  {
+   "gain": 0.7,
+   "kind": "file",
+   "path": "audio/drip.wav",
+   "time": 31.5
+  }
+ ],
+ "dialogue": [],
+ "audio_cuts": []
+}
