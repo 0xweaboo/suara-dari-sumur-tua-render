@@ -18,7 +18,7 @@
   "picture": {
    "before": "hook-before",
    "after": "hook-after",
-   "meaning": "Lampu teras rumah tua menyala dan Raka pulang ke rumah itu — suara dari sumur sudah memanggil namanya.",
+   "meaning": "Lampu teras rumah tua menyala dan Raka pulang ke rumah itu \u2014 suara dari sumur sudah memanggil namanya.",
    "region": {
     "h": 500,
     "w": 560,
@@ -237,7 +237,7 @@
       },
       {
        "alpha": 1,
-       "t": 1.3
+       "t": 1.1
       }
      ]
     }
@@ -307,7 +307,7 @@
       },
       {
        "alpha": 1,
-       "t": 1.3
+       "t": 1.05
       }
      ]
     }
@@ -684,7 +684,7 @@
      "after": 9.9,
      "before": 9.4,
      "hold": 10.4,
-     "mid": 9.65
+     "mid": 9.55
     }
    },
    {
@@ -713,7 +713,7 @@
    {
     "after": "Raka terkejut dan menoleh ke arah rumah, satu tangan terangkat ke dada",
     "before": "Raka membungkuk di bibir sumur, kepala menunduk ke dalam lubang",
-    "intent": "Raka terkejut — suara itu mengenalnya — dan ia menoleh ke arah rumah",
+    "intent": "Raka terkejut \u2014 suara itu mengenalnya \u2014 dan ia menoleh ke arah rumah",
     "kind": "local_action",
     "layer_ids": [
      "s5-before",
@@ -730,7 +730,7 @@
      "after": 15.15,
      "before": 14.65,
      "hold": 15.65,
-     "mid": 14.9
+     "mid": 14.76
     }
    },
    {
@@ -829,7 +829,7 @@
    {
     "after": "Sumur masih gelap; Raka mendengarkan suara dari dalam",
     "before": "Sumur nyaris gelap seluruhnya; ember di atas bibir",
-    "intent": "Sumur gelap kembali sunyi setelah ember naik — Raka mendengarkan",
+    "intent": "Sumur gelap kembali sunyi setelah ember naik \u2014 Raka mendengarkan",
     "kind": "motivated_hold",
     "layer_ids": [
      "s10-still"
@@ -847,7 +847,7 @@
      "hold": 29.4,
      "mid": 28.5
     },
-    "reason": "Setelah ember naik sendiri, keheningan sumur yang gelap membiarkan suara dari dalam kembali terdengar — ketegangan menggantung sebelum tetes terakhir jatuh.",
+    "reason": "Setelah ember naik sendiri, keheningan sumur yang gelap membiarkan suara dari dalam kembali terdengar \u2014 ketegangan menggantung sebelum tetes terakhir jatuh.",
     "supports_shot": 9,
     "reuse_reason": "g2 dipakai ulang dari shot penutup rencana lama (23.5-25.13); framing sumur gelap yang sama menjaga kontinuitas akhir film."
    },
@@ -896,7 +896,7 @@
      "hold": 34.4,
      "mid": 33.5
     },
-    "reason": "Setelah tetes terakhir jatuh, gambar sumur yang gelap dibiarkan diam sampai film berakhir — ketegangan menggantung.",
+    "reason": "Setelah tetes terakhir jatuh, gambar sumur yang gelap dibiarkan diam sampai film berakhir \u2014 ketegangan menggantung.",
     "supports_shot": 11,
     "reuse_reason": "n2 dipakai ulang dari shot 11 sebagai hold penutup; gambar yang sama menjaga akhir film tetap tenang."
    }
